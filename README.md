@@ -2,7 +2,7 @@
 
 A lightweight custom DNS server that redirects legacy Nintendo Wi-Fi Connection (WFC) domains to MegatronisWFC, making old DS games playable again over the internet.
 
-Perfect for playing Mario Kart Wii, Super Smash Bros. Brawl, Pokémon games, and many other titles that used Nintendo WFC / GameSpy servers — now defunct.
+Perfect for playing Mario Kart DS, Tetris DS, Pokémon games, and many other titles that used Nintendo WFC / GameSpy servers — now defunct.
 
 ## Features
 
@@ -16,7 +16,7 @@ Perfect for playing Mario Kart Wii, Super Smash Bros. Brawl, Pokémon games, and
 - Runs on port 53 (standard DNS port)
 - Lightweight and easy to package as a standalone executable
 
-## Supported Games / Domains
+## Domains
 
 Currently redirects the following domains:
 
